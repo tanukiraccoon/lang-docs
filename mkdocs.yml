@@ -1,0 +1,8 @@
+site_name: Lang Docs
+theme:
+  name: material
+plugins:
+  - include-markdown
+markdown_extensions:
+  - pymdownx.tabbed:
+      alternate_style: true
